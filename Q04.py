@@ -1,0 +1,7 @@
+s = input("Enter a whole number:: ")
+n = int(s)
+f = float(n)
+t = str(f)
+print("Integer:", n, type(n))
+print("Float:", f, type(f))
+print("String:", t, type(t))
